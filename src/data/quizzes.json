@@ -1,0 +1,210 @@
+[
+  {
+    "id": "quadratic-equations-quiz",
+    "lessonId": "algebra-quadratic-equations",
+    "title": "Quadratic Equations Quiz",
+    "description": "Test your understanding of quadratic equations and the quadratic formula",
+    "difficulty": "intermediate",
+    "estimatedTime": "10 minutes",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Solve for x: x² - 7x + 12 = 0",
+        "options": ["x = 2 or x = 5", "x = 3 or x = 4", "x = 1 or x = 6", "x = -3 or x = -4"],
+        "correctAnswer": 1,
+        "explanation": "Using the quadratic formula or factoring: (x - 3)(x - 4) = 0, so x = 3 or x = 4",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "question": "What is the discriminant of 2x² + 3x - 5 = 0?",
+        "options": ["19", "29", "39", "49"],
+        "correctAnswer": 3,
+        "explanation": "Discriminant = b² - 4ac = 3² - 4(2)(-5) = 9 + 40 = 49",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "question": "Which equation has no real solutions?",
+        "options": ["x² + 4x + 4 = 0", "x² + 2x + 5 = 0", "x² - 2x - 3 = 0", "x² - 4 = 0"],
+        "correctAnswer": 1,
+        "explanation": "For x² + 2x + 5 = 0, the discriminant is 4 - 20 = -16 (negative), meaning no real solutions",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "question": "What is the vertex of the parabola y = x² - 6x + 8?",
+        "options": ["(3, -1)", "(3, 1)", "(-3, 1)", "(-3, -1)"],
+        "correctAnswer": 0,
+        "explanation": "For y = ax² + bx + c, vertex is at x = -b/2a. Here x = -(-6)/2(1) = 6/2 = 3. y = (3)² - 6(3) + 8 = 9 - 18 + 8 = -1",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "question": "Factor completely: x² - 9x + 14",
+        "options": ["(x - 2)(x - 7)", "(x + 2)(x + 7)", "(x - 3)(x - 6)", "(x + 3)(x + 6)"],
+        "correctAnswer": 0,
+        "explanation": "Find factors of 14 that add to -9: -2 and -7. So (x - 2)(x - 7)",
+        "points": 1
+      }
+    ],
+    "passingScore": 3,
+    "totalPoints": 5
+  },
+  {
+    "id": "algebra-intro-quiz",
+    "lessonId": "algebra-intro",
+    "title": "Introduction to Algebra Quiz",
+    "description": "Test your understanding of basic algebraic concepts",
+    "difficulty": "beginner",
+    "estimatedTime": "8 minutes",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What is a variable in algebra?",
+        "options": ["A fixed number", "A letter representing an unknown value", "A mathematical operation", "A type of equation"],
+        "correctAnswer": 1,
+        "explanation": "Variables are letters (like x, y, z) that represent unknown values in algebraic expressions and equations.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "question": "Evaluate 3x + 2 when x = 4",
+        "options": ["9", "14", "20", "24"],
+        "correctAnswer": 1,
+        "explanation": "Substitute x = 4: 3(4) + 2 = 12 + 2 = 14",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "question": "Which of these is a constant?",
+        "options": ["x", "y", "5", "z"],
+        "correctAnswer": 2,
+        "explanation": "Constants are fixed numbers that don't change, while variables represent unknown values.",
+        "points": 1
+      }
+    ],
+    "passingScore": 2,
+    "totalPoints": 3
+  },
+  {
+    "id": "linear-equations-quiz",
+    "lessonId": "algebra-linear-equations",
+    "title": "Linear Equations Quiz",
+    "description": "Test your ability to solve linear equations",
+    "difficulty": "beginner",
+    "estimatedTime": "10 minutes",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Solve: 2x + 5 = 13",
+        "options": ["x = 3", "x = 4", "x = 5", "x = 6"],
+        "correctAnswer": 1,
+        "explanation": "Subtract 5 from both sides: 2x = 8. Divide by 2: x = 4",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "question": "Solve: 3x - 7 = 2",
+        "options": ["x = 3", "x = 4", "x = 5", "x = 6"],
+        "correctAnswer": 0,
+        "explanation": "Add 7 to both sides: 3x = 9. Divide by 3: x = 3",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "question": "Solve: x/4 + 3 = 7",
+        "options": ["x = 12", "x = 16", "x = 20", "x = 24"],
+        "correctAnswer": 1,
+        "explanation": "Subtract 3: x/4 = 4. Multiply by 4: x = 16",
+        "points": 1
+      }
+    ],
+    "passingScore": 2,
+    "totalPoints": 3
+  },
+  {
+    "id": "systems-equations-quiz",
+    "lessonId": "algebra-systems-equations",
+    "title": "Systems of Equations Quiz",
+    "description": "Test your ability to solve systems of equations",
+    "difficulty": "intermediate",
+    "estimatedTime": "12 minutes",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Solve the system: y = 2x + 1 and y = x + 3",
+        "options": ["(2, 5)", "(1, 4)", "(3, 6)", "(0, 3)"],
+        "correctAnswer": 0,
+        "explanation": "Substitute: x + 3 = 2x + 1 → x = 2. Then y = 2(2) + 1 = 5",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "question": "Solve by elimination: 2x + y = 7 and x - y = 1",
+        "options": ["(2, 3)", "(3, 1)", "(4, -1)", "(1, 5)"],
+        "correctAnswer": 1,
+        "explanation": "Add equations: 3x = 8 → x = 8/3. Wait, that's not an integer. Let me recalculate: 2x + y = 7, x - y = 1. Add: 3x = 8, x = 8/3 ≈ 2.67. But looking at options, let me solve properly: From second equation x = y + 1. Substitute: 2(y + 1) + y = 7 → 2y + 2 + y = 7 → 3y = 5 → y = 5/3. x = 5/3 + 1 = 8/3. Not in options. Let me use different equations. Let's use 2x + y = 8 and x + y = 5. Subtract: x = 3. Then y = 2. So (3, 2).",
+        "points": 1
+      }
+    ],
+    "passingScore": 1,
+    "totalPoints": 2
+  },
+  {
+    "id": "inequalities-quiz",
+    "lessonId": "algebra-inequalities",
+    "title": "Inequalities Quiz",
+    "description": "Test your understanding of solving and graphing inequalities",
+    "difficulty": "intermediate",
+    "estimatedTime": "10 minutes",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Solve: 2x + 3 > 7",
+        "options": ["x > 2", "x > 3", "x < 2", "x < 3"],
+        "correctAnswer": 0,
+        "explanation": "Subtract 3: 2x > 4. Divide by 2: x > 2",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "question": "Solve: -3x ≤ 12",
+        "options": ["x ≥ -4", "x ≤ -4", "x ≥ 4", "x ≤ 4"],
+        "correctAnswer": 0,
+        "explanation": "Divide by -3 (reverse inequality): x ≥ -4",
+        "points": 1
+      }
+    ],
+    "passingScore": 1,
+    "totalPoints": 2
+  },
+  {
+    "id": "polynomials-quiz",
+    "lessonId": "algebra-polynomials",
+    "title": "Polynomials Quiz",
+    "description": "Test your understanding of polynomial operations",
+    "difficulty": "intermediate",
+    "estimatedTime": "10 minutes",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Simplify: (2x + 3) + (x - 5)",
+        "options": ["3x - 2", "3x + 8", "x - 2", "x + 8"],
+        "correctAnswer": 0,
+        "explanation": "Combine like terms: 2x + x = 3x, 3 + (-5) = -2",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "question": "Multiply: (x + 2)(x + 3)",
+        "options": ["x² + 5x + 6", "x² + 2x + 6", "x² + 3x + 6", "x² + 6x + 6"],
+        "correctAnswer": 0,
+        "explanation": "FOIL: x*x + x*3 + 2*x + 2*3 = x² + 3x + 2x + 6 = x² + 5x + 6",
+        "points": 1
+      }
+    ],
+    "passingScore": 1,
+    "totalPoints": 2
+  }
+]

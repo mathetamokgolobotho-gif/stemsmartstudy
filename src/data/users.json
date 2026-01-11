@@ -1,0 +1,71 @@
+[
+  {
+    "id": "user-1",
+    "username": "alex_student",
+    "email": "alex@example.com",
+    "firstName": "Alex",
+    "lastName": "Johnson",
+    "gradeId": "grade-9",
+    "enrollmentDate": "2024-09-01",
+    "lastLogin": "2024-01-08",
+    "isActive": true,
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "difficulty": "intermediate"
+    },
+    "stats": {
+      "totalLessonsCompleted": 12,
+      "totalQuizzesTaken": 8,
+      "averageScore": 85,
+      "studyStreak": 5,
+      "totalStudyTime": 480
+    }
+  },
+  {
+    "id": "user-2",
+    "username": "sarah_learner",
+    "email": "sarah@example.com",
+    "firstName": "Sarah",
+    "lastName": "Williams",
+    "gradeId": "grade-10",
+    "enrollmentDate": "2024-08-15",
+    "lastLogin": "2024-01-07",
+    "isActive": true,
+    "preferences": {
+      "theme": "light",
+      "notifications": false,
+      "difficulty": "advanced"
+    },
+    "stats": {
+      "totalLessonsCompleted": 18,
+      "totalQuizzesTaken": 12,
+      "averageScore": 92,
+      "studyStreak": 12,
+      "totalStudyTime": 720
+    }
+  },
+  {
+    "id": "user-3",
+    "username": "mike_math",
+    "email": "mike@example.com",
+    "firstName": "Mike",
+    "lastName": "Chen",
+    "gradeId": "grade-11",
+    "enrollmentDate": "2024-09-05",
+    "lastLogin": "2024-01-08",
+    "isActive": true,
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "difficulty": "intermediate"
+    },
+    "stats": {
+      "totalLessonsCompleted": 25,
+      "totalQuizzesTaken": 15,
+      "averageScore": 88,
+      "studyStreak": 8,
+      "totalStudyTime": 600
+    }
+  }
+]

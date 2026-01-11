@@ -1,0 +1,38 @@
+[
+  {
+    "id": "grade-9",
+    "name": "Grade 9",
+    "level": 9,
+    "description": "Introduction to high school life sciences including cell biology, basic ecology, and human anatomy.",
+    "subjects": ["Life Science", "Science"],
+    "recommendedAgeRange": "14-15",
+    "topics": ["cell-biology", "ecology", "anatomy"]
+  },
+  {
+    "id": "grade-10",
+    "name": "Grade 10",
+    "level": 10,
+    "description": "Building on life sciences foundations with genetics, evolution, and environmental science.",
+    "subjects": ["Life Science", "Science"],
+    "recommendedAgeRange": "15-16",
+    "topics": ["genetics", "evolution", "environment"]
+  },
+  {
+    "id": "grade-11",
+    "name": "Grade 11",
+    "level": 11,
+    "description": "Advanced life sciences including human physiology, biodiversity, and ecological systems.",
+    "subjects": ["Life Science", "Science"],
+    "recommendedAgeRange": "16-17",
+    "topics": ["physiology", "biodiversity", "ecology"]
+  },
+  {
+    "id": "grade-12",
+    "name": "Grade 12",
+    "level": 12,
+    "description": "College preparatory life sciences including molecular biology, evolutionary biology, and biotechnology.",
+    "subjects": ["Life Science", "Science"],
+    "recommendedAgeRange": "17-18",
+    "topics": ["molecular-biology", "evolution", "biotechnology"]
+  }
+]

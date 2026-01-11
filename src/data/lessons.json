@@ -1,0 +1,727 @@
+[
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-1",
+    "topicId": "dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "DNA Structure and Function",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Describe the structure of DNA",
+      "Identify the components of a DNA nucleotide",
+      "Explain complementary base pairing"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Introduction to DNA",
+          "content": "DNA (deoxyribonucleic acid) is the genetic material found in the nucleus of cells. It carries hereditary information that determines the structure and functioning of organisms."
+        },
+        {
+          "type": "list",
+          "title": "Components of DNA",
+          "content": [
+            "DNA is made up of repeating units called nucleotides",
+            "Each nucleotide consists of a phosphate group, a deoxyribose sugar, and a nitrogenous base",
+            "There are four nitrogenous bases: adenine, thymine, cytosine, and guanine"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Double Helix Structure",
+          "content": "DNA consists of two strands twisted around each other to form a double helix. The sugar and phosphate form the backbone of each strand, while the nitrogenous bases point inwards."
+        },
+        {
+          "type": "list",
+          "title": "Complementary Base Pairing",
+          "content": [
+            "Adenine always pairs with thymine",
+            "Cytosine always pairs with guanine",
+            "These base pairs are held together by hydrogen bonds"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Importance of DNA Structure",
+          "content": "The structure of DNA allows it to replicate accurately and store genetic information, which is essential for growth, repair, and reproduction."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-2",
+    "topicId": "dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "DNA Replication",
+    "order": 2,
+    "duration": "25 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Explain the process of DNA replication",
+      "Identify the enzymes involved in replication",
+      "Understand the importance of accurate replication"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Overview of DNA Replication",
+          "content": "DNA replication is the process by which a cell makes an identical copy of its DNA before cell division. This ensures that each daughter cell receives the same genetic information."
+        },
+        {
+          "type": "list",
+          "title": "Steps of DNA Replication",
+          "content": [
+            "Initiation: DNA helicase unwinds the double helix",
+            "Elongation: DNA polymerase adds nucleotides to the growing strand",
+            "Termination: Two identical DNA molecules are formed"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Enzymes and Proteins Involved",
+          "content": "Several enzymes work together during replication: helicase separates the strands, polymerase adds nucleotides, and ligase joins fragments."
+        },
+        {
+          "type": "text",
+          "title": "Semi-Conservative Replication",
+          "content": "Each new DNA molecule consists of one original strand and one newly synthesized strand, ensuring genetic continuity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-3",
+    "topicId": "dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Protein Synthesis",
+    "order": 3,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe the process of transcription",
+      "Compare DNA and RNA structures",
+      "Explain the role of RNA polymerase"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Introduction to Transcription",
+          "content": "Transcription is the process of synthesizing RNA from a DNA template. It occurs in the nucleus and is the first step in gene expression."
+        },
+        {
+          "type": "list",
+          "title": "Differences Between DNA and RNA",
+          "content": [
+            "RNA has ribose sugar instead of deoxyribose",
+            "RNA uses uracil instead of thymine",
+            "RNA is usually single-stranded",
+            "RNA has different functions"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Mechanism",
+          "content": "RNA polymerase binds to the promoter region and synthesizes RNA in the 5' to 3' direction, using one DNA strand as template."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-4",
+    "topicId": "dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Genetic Code & Codons",
+    "order": 4,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define the genetic code",
+      "Explain the meaning of codons and anticodons",
+      "Interpret a genetic code (codon) table",
+      "Apply codon knowledge to determine amino acid sequences"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "1.4.1 Definition of the Genetic Code",
+          "content": "The genetic code is the set of rules by which sequences of bases in mRNA determine the sequence of amino acids in a protein. Properties include: universal (same code used by almost all organisms), degenerate (most amino acids coded by more than one codon), and non-overlapping (each base part of only one codon)."
+        },
+        {
+          "type": "text",
+          "title": "1.4.2 Codons and Anticodons",
+          "content": "A codon is a triplet of bases on mRNA. An anticodon is a complementary triplet of bases on tRNA. Codons and anticodons pair during translation at the ribosome."
+        },
+        {
+          "type": "text",
+          "title": "1.4.3 Start and Stop Codons",
+          "content": "AUG is the start codon (codes for methionine). Stop codons are UAA, UAG, UGA. Start and stop codons control the initiation and termination of protein synthesis."
+        },
+        {
+          "type": "text",
+          "title": "1.4.4 The Genetic Code (Codon) Table",
+          "content": "The codon table shows amino acids coded by mRNA triplets. Read as: first base (left), second base (top), third base (right). Uses mRNA codons, not DNA."
+        },
+        {
+          "type": "text",
+          "title": "1.4.5 Application: Determining Amino Acid Sequences",
+          "content": "Example: mRNA sequence AUG UUU GGU UAA. Start at AUG (Met), then UUU (Phe), GGU (Gly), UAA (Stop). Amino acid sequence: Met-Phe-Gly."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-5",
+    "topicId": "dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Mutations (types + effects)",
+    "order": 5,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define a mutation",
+      "Distinguish between gene mutations and chromosomal mutations",
+      "Explain how mutations occur",
+      "Describe the effects of mutations on protein synthesis",
+      "State the role of mutations in genetic variation and evolution"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "1.5.1 Definition of a Mutation",
+          "content": "A mutation is a permanent change in DNA. Mutations may occur spontaneously or due to mutagens such as radiation and chemicals."
+        },
+        {
+          "type": "text",
+          "title": "1.5.2 Causes of Mutations",
+          "content": "Mutations can be caused by errors during DNA replication or by mutagens including radiation (UV, X-rays) and chemicals. These factors alter DNA structure."
+        },
+        {
+          "type": "text",
+          "title": "1.5.3 Gene Mutations",
+          "content": "Gene mutations include base substitution, insertion, and deletion. These changes can alter codons and affect amino acid sequences in proteins."
+        },
+        {
+          "type": "text",
+          "title": "1.5.4 Chromosomal Mutations",
+          "content": "Chromosomal mutations involve changes in chromosome structure, including deletion, duplication, inversion, and translocation. These affect large sections of DNA."
+        },
+        {
+          "type": "text",
+          "title": "1.5.5 Effects of Mutations",
+          "content": "Mutations may be harmful (causing disorders), beneficial, or neutral. They can change proteins, cause genetic disorders like sickle cell anaemia, and create variation in populations."
+        },
+        {
+          "type": "text",
+          "title": "1.5.6 Importance of Mutations",
+          "content": "Mutations provide genetic variation, which is essential for natural selection and evolution."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-6",
+    "topicId": "dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Chromosomes, Genes & Alleles",
+    "order": 6,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define chromosomes, genes, and alleles",
+      "Explain the relationship between chromosomes, genes, and DNA",
+      "Distinguish clearly between genes and alleles",
+      "Use correct terminology to describe homologous chromosomes",
+      "Apply knowledge of alleles to inheritance-related exam questions"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "1.6.1 Chromosomes",
+          "content": "Chromosomes are structures made of DNA and proteins that carry genetic information. They are found in the nucleus and exist as homologous pairs."
+        },
+        {
+          "type": "text",
+          "title": "1.6.2 Genes",
+          "content": "A gene is a specific segment of DNA that codes for a particular protein. Genes occupy fixed positions called loci on chromosomes."
+        },
+        {
+          "type": "text",
+          "title": "1.6.3 Alleles",
+          "content": "Alleles are different forms of the same gene. They are found at the same locus on homologous chromosomes."
+        },
+        {
+          "type": "text",
+          "title": "1.6.4 Relationship Between Chromosomes, Genes, and Alleles",
+          "content": "Chromosomes contain DNA, which contains genes, which have different forms called alleles. Alleles occupy the same locus on homologous chromosomes."
+        },
+        {
+          "type": "text",
+          "title": "1.6.5 Exam Application",
+          "content": "Homologous chromosomes carry the same genes but may have different alleles at the same loci."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-7",
+    "topicId": "dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "DNA Technology (basic: fingerprints, GMOs)",
+    "order": 7,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define DNA technology",
+      "Explain the basic principles of DNA fingerprinting",
+      "State the uses of DNA fingerprinting",
+      "Define genetically modified organisms (GMOs)",
+      "Explain how GMOs are produced (basic overview)",
+      "Discuss advantages and disadvantages of GMOs"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "7.1 Definition of DNA Technology",
+          "content": "DNA technology is the use of DNA analysis and manipulation for practical purposes. It relies on the uniqueness of DNA."
+        },
+        {
+          "type": "text",
+          "title": "7.2 DNA Fingerprinting",
+          "content": "DNA fingerprinting analyses patterns of DNA fragments to identify individuals. DNA fragments differ between individuals, and no two individuals (except identical twins) have the same DNA fingerprint. Uses include forensic investigations, paternity testing, and identifying human remains."
+        },
+        {
+          "type": "text",
+          "title": "7.3 Genetically Modified Organisms (GMOs)",
+          "content": "A GMO is an organism that contains genes from another organism. GMOs are produced by identifying a desired gene, inserting it into another organism, and allowing the organism to express the new characteristic."
+        },
+        {
+          "type": "text",
+          "title": "7.4 Advantages and Disadvantages of GMOs",
+          "content": "Advantages of GMOs include increased crop yield, resistance to pests or disease, and improved nutritional value. Disadvantages include ethical concerns, possible environmental impact, and unknown long-term health effects."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-8",
+    "topicId": "dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Topic Mastery Assessment: DNA & Genetic Information",
+    "order": 8,
+    "duration": "35-40 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Demonstrate mastery of DNA and genetic information concepts",
+      "Apply knowledge to exam-style questions across all topics",
+      "Receive detailed performance analytics and feedback",
+      "Identify readiness for summative assessments"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Assessment Overview",
+          "content": "A comprehensive summative assessment covering all DNA and genetic information topics. Includes multiple-choice questions, structured responses, and applied biology questions worth 40 marks total."
+        },
+        {
+          "type": "text",
+          "title": "Topics Assessed",
+          "content": "DNA structure and function, DNA replication, protein synthesis, genetic code, mutations, chromosomes/genes/alleles, and DNA technology including fingerprinting and GMOs."
+        },
+        {
+          "type": "text",
+          "title": "Assessment Structure",
+          "content": "Section A: 15 multiple-choice questions (20 marks), Section B: 5 short-answer questions (12 marks), Section C: 1 extended-response question (8 marks)."
+        },
+        {
+          "type": "text",
+          "title": "Results & Analytics",
+          "content": "Receive a mastery score, readiness status, topic-by-topic breakdown, and actionable feedback to guide further learning."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-cell-division-meiosis-lesson-1",
+    "topicId": "cell-division-meiosis",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Introduction to Meiosis",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Compare mitosis and meiosis",
+      "Explain the purpose of meiosis",
+      "Identify when meiosis occurs"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Cell Division Types",
+          "content": "Cells divide through mitosis for growth and repair, or meiosis for producing gametes in sexual reproduction."
+        },
+        {
+          "type": "list",
+          "title": "Key Differences",
+          "content": [
+            "Mitosis produces two identical diploid cells",
+            "Meiosis produces four genetically diverse haploid cells",
+            "Meiosis involves two divisions, mitosis one"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Purpose of Meiosis",
+          "content": "Meiosis ensures genetic diversity and maintains chromosome number across generations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-reproduction-vertebrates-lesson-1",
+    "topicId": "reproduction-vertebrates",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Asexual Reproduction in Vertebrates",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Describe asexual reproduction methods",
+      "Explain advantages and disadvantages",
+      "Give examples in vertebrates"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Asexual Reproduction",
+          "content": "Asexual reproduction involves a single parent producing offspring genetically identical to itself."
+        },
+        {
+          "type": "list",
+          "title": "Methods in Vertebrates",
+          "content": [
+            "Parthenogenesis: Development of unfertilized egg",
+            "Budding: New organism grows from parent",
+            "Fragmentation: Body breaks into pieces that regenerate"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Advantages and Disadvantages",
+          "content": "Asexual reproduction is fast and energy-efficient but produces less genetic diversity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-human-reproduction-lesson-1",
+    "topicId": "human-reproduction",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Male Reproductive System",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Identify structures of the male reproductive system",
+      "Explain sperm production and maturation",
+      "Describe hormonal control"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "list",
+          "title": "Male Reproductive Organs",
+          "content": [
+            "Testes: Produce sperm and testosterone",
+            "Epididymis: Stores and matures sperm",
+            "Vas deferens: Transports sperm",
+            "Seminal vesicles and prostate: Produce seminal fluid"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Spermatogenesis",
+          "content": "Sperm production occurs in the seminiferous tubules through meiosis, taking about 74 days."
+        },
+        {
+          "type": "text",
+          "title": "Hormonal Regulation",
+          "content": "Testosterone from testes and FSH/LH from pituitary gland regulate reproduction."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-genetics-inheritance-lesson-1",
+    "topicId": "genetics-inheritance",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Mendel's Laws",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "State Mendel's laws of inheritance",
+      "Explain segregation and independent assortment",
+      "Apply laws to monohybrid crosses"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Gregor Mendel",
+          "content": "Mendel studied pea plants and discovered the basic principles of inheritance."
+        },
+        {
+          "type": "list",
+          "title": "Law of Segregation",
+          "content": [
+            "Each individual has two alleles for each trait",
+            "Alleles separate during gamete formation",
+            "Each gamete carries one allele"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Law of Independent Assortment",
+          "content": "Genes for different traits assort independently during gamete formation."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-human-environment-interaction-lesson-1",
+    "topicId": "human-environment-interaction",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Sensory Systems",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Describe the main sensory systems",
+      "Explain how stimuli are detected",
+      "Discuss sensory adaptation"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "list",
+          "title": "Human Senses",
+          "content": [
+            "Vision: Detects light and color",
+            "Hearing: Detects sound waves",
+            "Touch: Detects pressure, temperature, pain",
+            "Taste and smell: Chemical detection",
+            "Balance and proprioception: Body position"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Sensory Receptors",
+          "content": "Specialized cells convert environmental stimuli into electrical signals sent to the brain."
+        },
+        {
+          "type": "text",
+          "title": "Sensory Adaptation",
+          "content": "Sensory systems become less sensitive to constant stimuli to focus on changes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-endocrine-homeostasis-lesson-1",
+    "topicId": "endocrine-homeostasis",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Endocrine Glands and Hormones",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Identify major endocrine glands",
+      "Explain hormone action",
+      "Describe feedback mechanisms"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "list",
+          "title": "Major Endocrine Glands",
+          "content": [
+            "Pituitary: Master gland controlling others",
+            "Thyroid: Regulates metabolism",
+            "Adrenal: Stress response",
+            "Pancreas: Blood sugar control",
+            "Gonads: Reproductive hormones"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hormone Action",
+          "content": "Hormones bind to receptors on target cells, triggering cellular responses."
+        },
+        {
+          "type": "text",
+          "title": "Negative Feedback",
+          "content": "Most endocrine systems use negative feedback to maintain homeostasis."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-plant-environment-responses-lesson-1",
+    "topicId": "plant-environment-responses",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Plant Hormones",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Identify major plant hormones",
+      "Explain their functions",
+      "Describe tropic responses"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "list",
+          "title": "Plant Hormones",
+          "content": [
+            "Auxin: Cell elongation and growth",
+            "Gibberellins: Stem elongation",
+            "Cytokinins: Cell division",
+            "Abscisic acid: Stress response",
+            "Ethylene: Fruit ripening"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Tropisms",
+          "content": "Directed growth responses to environmental stimuli, controlled by hormones."
+        },
+        {
+          "type": "text",
+          "title": "Phototropism",
+          "content": "Growth towards light, mediated by auxin redistribution."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-natural-selection-lesson-1",
+    "topicId": "natural-selection",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Evidence for Evolution",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Describe evidence supporting evolution",
+      "Explain fossil record",
+      "Discuss comparative anatomy"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "list",
+          "title": "Evidence for Evolution",
+          "content": [
+            "Fossil record: Shows transitional forms",
+            "Comparative anatomy: Homologous structures",
+            "Molecular biology: DNA similarities",
+            "Biogeography: Species distribution patterns"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Fossil Record",
+          "content": "Fossils provide a timeline of life forms, showing gradual changes over time."
+        },
+        {
+          "type": "text",
+          "title": "Homologous Structures",
+          "content": "Similar structures in different species indicate common ancestry."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-human-evolutionary-history-lesson-1",
+    "topicId": "human-evolutionary-history",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Primate Evolution",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "intermediate",
+    "objectives": [
+      "Describe primate characteristics",
+      "Trace primate evolutionary history",
+      "Identify human-primate similarities"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Characteristics of Primates",
+          "content": "Primates have grasping hands, forward-facing eyes, and complex brains."
+        },
+        {
+          "type": "list",
+          "title": "Primate Groups",
+          "content": [
+            "Prosimians: Lemurs, tarsiers",
+            "Anthropoids: Monkeys, apes, humans",
+            "Hominoids: Apes and humans"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Human-Primate Common Ancestry",
+          "content": "Humans share a common ancestor with chimpanzees about 6-7 million years ago."
+        }
+      ]
+    }
+  }
+]

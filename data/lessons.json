@@ -1,0 +1,2564 @@
+[
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-1",
+    "topicId": "ls-gr12-dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "The Structure of DNA",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe the basic structure of DNA",
+      "Explain the role of nucleotides in DNA",
+      "Identify the components of a DNA molecule"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Introduction to DNA",
+          "content": "Deoxyribonucleic acid, or DNA, is the molecule that carries genetic information in all living organisms. It is a long polymer made up of repeating units called nucleotides."
+        },
+        {
+          "type": "list",
+          "title": "Key Components",
+          "content": [
+            "Nucleotides consist of a sugar, a phosphate group, and a nitrogenous base",
+            "The sugar in DNA is deoxyribose",
+            "Nitrogenous bases include adenine, guanine, cytosine, and thymine",
+            "The structure is a double helix with base pairing"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Significance",
+          "content": "The structure of DNA allows for the storage and transmission of genetic information from one generation to the next."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-2",
+    "topicId": "ls-gr12-dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "DNA Replication Process",
+    "order": 2,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain the process of DNA replication",
+      "Identify the enzymes involved in replication",
+      "Describe the semi-conservative nature of replication"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Overview of Replication",
+          "content": "DNA replication is the process by which a cell makes an identical copy of its DNA before cell division. It ensures that each daughter cell receives the same genetic information."
+        },
+        {
+          "type": "list",
+          "title": "Steps in Replication",
+          "content": [
+            "Unwinding of the double helix by helicase",
+            "Synthesis of new strands by DNA polymerase",
+            "Priming by RNA primers",
+            "Ligation of fragments by DNA ligase"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Key Features",
+          "content": "Replication is semi-conservative, meaning each new DNA molecule consists of one original strand and one newly synthesized strand."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-3",
+    "topicId": "dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Protein Synthesis",
+    "order": 3,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe the process of transcription",
+      "Compare DNA and RNA structures",
+      "Explain the role of RNA polymerase"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Introduction to Transcription",
+          "content": "Transcription is the process of synthesizing RNA from a DNA template. It occurs in the nucleus and is the first step in gene expression."
+        },
+        {
+          "type": "list",
+          "title": "Differences Between DNA and RNA",
+          "content": [
+            "RNA has ribose sugar instead of deoxyribose",
+            "RNA uses uracil instead of thymine",
+            "RNA is usually single-stranded",
+            "RNA has different functions"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Mechanism",
+          "content": "RNA polymerase binds to the promoter region and synthesizes RNA in the 5' to 3' direction, using one DNA strand as template."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-4",
+    "topicId": "ls-gr12-dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Translation: Protein Synthesis",
+    "order": 4,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain the process of translation",
+      "Identify the components of the translation machinery",
+      "Describe the genetic code"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Overview of Translation",
+          "content": "Translation is the process by which ribosomes synthesize proteins using mRNA as a template. It occurs in the cytoplasm."
+        },
+        {
+          "type": "list",
+          "title": "Key Elements",
+          "content": [
+            "mRNA carries the genetic code",
+            "tRNA brings amino acids",
+            "Ribosomes provide the site for synthesis",
+            "The genetic code is triplet and degenerate"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Stages",
+          "content": "Translation involves initiation, elongation, and termination, resulting in a polypeptide chain."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-5",
+    "topicId": "ls-gr12-dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Gene Regulation",
+    "order": 5,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain how genes are regulated",
+      "Describe operons in prokaryotes",
+      "Discuss eukaryotic gene regulation"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Importance of Regulation",
+          "content": "Gene regulation ensures that genes are expressed at the right time and in the right amount, allowing cells to respond to their environment."
+        },
+        {
+          "type": "list",
+          "title": "Prokaryotic Regulation",
+          "content": [
+            "Operons group related genes",
+            "Lac operon example",
+            "Repressors and activators control expression",
+            "Induction and repression mechanisms"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Eukaryotic Regulation",
+          "content": "In eukaryotes, regulation occurs at multiple levels including chromatin modification, transcription factors, and post-transcriptional control."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-dna-genetic-information-lesson-6",
+    "topicId": "ls-gr12-dna-genetic-information",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Mutations and Their Effects",
+    "order": 6,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define different types of mutations",
+      "Explain causes of mutations",
+      "Discuss the impact of mutations on organisms"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "What are Mutations?",
+          "content": "Mutations are changes in the DNA sequence that can affect gene function. They can be beneficial, neutral, or harmful."
+        },
+        {
+          "type": "list",
+          "title": "Types of Mutations",
+          "content": [
+            "Point mutations: substitution, insertion, deletion",
+            "Frameshift mutations",
+            "Chromosomal mutations: deletions, duplications",
+            "Gene mutations vs. chromosomal aberrations"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Consequences",
+          "content": "Mutations can lead to genetic disorders, cancer, or provide variation for evolution."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-cell-division-meiosis-lesson-1",
+    "topicId": "ls-gr12-cell-division-meiosis",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Introduction to Meiosis",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Compare mitosis and meiosis",
+      "Explain the purpose of meiosis",
+      "Describe the stages of meiosis"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Meiosis vs. Mitosis",
+          "content": "Meiosis is a type of cell division that produces gametes with half the chromosome number, unlike mitosis which produces identical daughter cells."
+        },
+        {
+          "type": "list",
+          "title": "Key Differences",
+          "content": [
+            "Meiosis results in 4 haploid cells",
+            "Involves two divisions: Meiosis I and II",
+            "Genetic recombination occurs",
+            "Chromosome number is halved"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Importance",
+          "content": "Meiosis ensures genetic diversity and maintains chromosome number across generations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-cell-division-meiosis-lesson-2",
+    "topicId": "ls-gr12-cell-division-meiosis",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Meiosis I: Reduction Division",
+    "order": 2,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe the phases of Meiosis I",
+      "Explain crossing over",
+      "Understand independent assortment"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Phases of Meiosis I",
+          "content": "Meiosis I includes prophase I, metaphase I, anaphase I, and telophase I, resulting in two haploid cells."
+        },
+        {
+          "type": "list",
+          "title": "Key Events",
+          "content": [
+            "Synapsis and crossing over in prophase I",
+            "Homologous chromosomes align in metaphase I",
+            "Separation of homologous pairs in anaphase I",
+            "Formation of dyads"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Genetic Variation",
+          "content": "Crossing over and independent assortment increase genetic diversity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-cell-division-meiosis-lesson-3",
+    "topicId": "ls-gr12-cell-division-meiosis",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Meiosis II: Equational Division",
+    "order": 3,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe Meiosis II",
+      "Compare Meiosis II to mitosis",
+      "Explain the outcome of meiosis"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Overview",
+          "content": "Meiosis II is similar to mitosis, separating sister chromatids to produce four haploid gametes."
+        },
+        {
+          "type": "list",
+          "title": "Phases",
+          "content": [
+            "Prophase II: nuclear envelope breaks down",
+            "Metaphase II: chromosomes align at equator",
+            "Anaphase II: sister chromatids separate",
+            "Telophase II: four haploid cells form"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Final Result",
+          "content": "Each gamete contains one chromosome from each homologous pair, ensuring haploidy."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-cell-division-meiosis-lesson-4",
+    "topicId": "ls-gr12-cell-division-meiosis",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Gamete Formation",
+    "order": 4,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain spermatogenesis",
+      "Describe oogenesis",
+      "Compare male and female gametogenesis"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Spermatogenesis",
+          "content": "In males, meiosis produces four functional sperm cells from each spermatocyte."
+        },
+        {
+          "type": "list",
+          "title": "Oogenesis",
+          "content": [
+            "One egg and three polar bodies",
+            "Asymmetric cytokinesis",
+            "Polar bodies degenerate",
+            "Egg contains most cytoplasm"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Differences",
+          "content": "Female gametogenesis is unequal, producing one large egg, while males produce four equal sperm."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-cell-division-meiosis-lesson-5",
+    "topicId": "ls-gr12-cell-division-meiosis",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Errors in Meiosis",
+    "order": 5,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Identify common meiotic errors",
+      "Explain nondisjunction",
+      "Discuss consequences of meiotic errors"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Nondisjunction",
+          "content": "Nondisjunction occurs when chromosomes fail to separate properly, leading to aneuploidy."
+        },
+        {
+          "type": "list",
+          "title": "Types of Errors",
+          "content": [
+            "Trisomy: extra chromosome",
+            "Monosomy: missing chromosome",
+            "Down syndrome as an example",
+            "Turner syndrome"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Impact",
+          "content": "Meiotic errors can cause genetic disorders and affect fertility."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-modes-reproduction-vertebrate-animals-lesson-1",
+    "topicId": "ls-gr12-modes-reproduction-vertebrate-animals",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Overview of Reproduction",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define reproduction",
+      "Compare asexual and sexual reproduction",
+      "Explain advantages of each mode"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Purpose of Reproduction",
+          "content": "Reproduction ensures the continuation of species and maintains population stability."
+        },
+        {
+          "type": "list",
+          "title": "Asexual Reproduction",
+          "content": [
+            "Produces identical offspring",
+            "Faster and requires less energy",
+            "Common in invertebrates",
+            "Examples: budding, fission"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Sexual Reproduction",
+          "content": "Involves gametes from two parents, leading to genetic diversity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-modes-reproduction-vertebrate-animals-lesson-2",
+    "topicId": "ls-gr12-modes-reproduction-vertebrate-animals",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Sexual Reproduction in Vertebrates",
+    "order": 2,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe internal fertilization",
+      "Explain external fertilization",
+      "Compare reproductive strategies"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Fertilization Methods",
+          "content": "Vertebrates use either internal or external fertilization depending on their habitat."
+        },
+        {
+          "type": "list",
+          "title": "Internal Fertilization",
+          "content": [
+            "Occurs inside the female body",
+            "Common in terrestrial vertebrates",
+            "Provides protection to embryos",
+            "Examples: mammals, birds"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "External Fertilization",
+          "content": "Gametes are released into the environment, typical of aquatic species like fish and amphibians."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-modes-reproduction-vertebrate-animals-lesson-3",
+    "topicId": "ls-gr12-modes-reproduction-vertebrate-animals",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Asexual Reproduction Methods",
+    "order": 3,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Identify asexual methods in vertebrates",
+      "Explain parthenogenesis",
+      "Discuss budding and regeneration"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Parthenogenesis",
+          "content": "Some vertebrates can reproduce asexually through parthenogenesis, where eggs develop without fertilization."
+        },
+        {
+          "type": "list",
+          "title": "Other Methods",
+          "content": [
+            "Budding in some fish species",
+            "Regeneration in lizards",
+            "Fragmentation in certain amphibians",
+            "Hermaphroditism"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Rarity in Vertebrates",
+          "content": "Asexual reproduction is less common in vertebrates compared to invertebrates."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-modes-reproduction-vertebrate-animals-lesson-4",
+    "topicId": "ls-gr12-modes-reproduction-vertebrate-animals",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Reproductive Strategies",
+    "order": 4,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain r-selection and K-selection",
+      "Describe mating systems",
+      "Discuss reproductive success"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Life History Strategies",
+          "content": "Species adopt different reproductive strategies based on environmental pressures."
+        },
+        {
+          "type": "list",
+          "title": "R vs K Selection",
+          "content": [
+            "R-selected: many offspring, little parental care",
+            "K-selected: few offspring, extensive care",
+            "Examples: fish vs. mammals"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Mating Systems",
+          "content": "Include monogamy, polygamy, and promiscuity, influencing reproductive success."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-modes-reproduction-vertebrate-animals-lesson-5",
+    "topicId": "ls-gr12-modes-reproduction-vertebrate-animals",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Parental Care",
+    "order": 5,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe types of parental care",
+      "Explain benefits of care",
+      "Compare care in different species"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Importance",
+          "content": "Parental care increases offspring survival rates and reproductive success."
+        },
+        {
+          "type": "list",
+          "title": "Types of Care",
+          "content": [
+            "Egg guarding in fish",
+            "Nest building in birds",
+            "Nursing in mammals",
+            "Teaching behaviors"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Variations",
+          "content": "Care can be provided by one or both parents, or even by groups in social species."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-modes-reproduction-vertebrate-animals-lesson-6",
+    "topicId": "ls-gr12-modes-reproduction-vertebrate-animals",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 1,
+    "title": "Reproductive Adaptations",
+    "order": 6,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Identify reproductive adaptations",
+      "Explain seasonal breeding",
+      "Discuss environmental influences"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Adaptations",
+          "content": "Vertebrates have evolved various adaptations to optimize reproduction in their environments."
+        },
+        {
+          "type": "list",
+          "title": "Examples",
+          "content": [
+            "Seasonal breeding cycles",
+            "Courtship behaviors",
+            "Secondary sexual characteristics",
+            "Viviparity vs. oviparity"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Environmental Factors",
+          "content": "Climate, food availability, and predation pressure influence reproductive strategies."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-reproduction-humans-lesson-1",
+    "topicId": "ls-gr12-reproduction-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Male Reproductive System",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Identify structures of the male reproductive system",
+      "Explain sperm production",
+      "Describe hormonal control"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Overview",
+          "content": "The male reproductive system produces and delivers sperm for fertilization."
+        },
+        {
+          "type": "list",
+          "title": "Key Structures",
+          "content": [
+            "Testes: produce sperm and testosterone",
+            "Epididymis: stores and matures sperm",
+            "Vas deferens: transports sperm",
+            "Prostate and seminal vesicles: produce semen"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hormonal Regulation",
+          "content": "Testosterone and FSH/LH from the pituitary control spermatogenesis."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-reproduction-humans-lesson-2",
+    "topicId": "ls-gr12-reproduction-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Female Reproductive System",
+    "order": 2,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe female reproductive organs",
+      "Explain oogenesis",
+      "Discuss hormonal cycles"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Structures",
+          "content": "The female system includes ovaries, fallopian tubes, uterus, and vagina."
+        },
+        {
+          "type": "list",
+          "title": "Functions",
+          "content": [
+            "Ovaries produce eggs and hormones",
+            "Fallopian tubes transport eggs",
+            "Uterus nurtures the embryo",
+            "Vagina serves as birth canal"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Oogenesis",
+          "content": "Females produce one mature egg per cycle through meiosis."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-reproduction-humans-lesson-3",
+    "topicId": "ls-gr12-reproduction-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "The Menstrual Cycle",
+    "order": 3,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain phases of the menstrual cycle",
+      "Describe hormonal changes",
+      "Discuss cycle regulation"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Cycle Overview",
+          "content": "The menstrual cycle prepares the body for pregnancy and occurs monthly."
+        },
+        {
+          "type": "list",
+          "title": "Phases",
+          "content": [
+            "Menstrual phase: shedding of uterine lining",
+            "Follicular phase: follicle development",
+            "Ovulation: egg release",
+            "Luteal phase: corpus luteum formation"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hormones",
+          "content": "Estrogen and progesterone regulate the cycle under pituitary control."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-reproduction-humans-lesson-4",
+    "topicId": "ls-gr12-reproduction-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Fertilization and Implantation",
+    "order": 4,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe the fertilization process",
+      "Explain implantation",
+      "Discuss early embryonic development"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Fertilization",
+          "content": "Sperm meets egg in the fallopian tube, forming a zygote."
+        },
+        {
+          "type": "list",
+          "title": "Process",
+          "content": [
+            "Sperm penetrates egg membrane",
+            "Nuclei fuse",
+            "Zygote begins cell division",
+            "Travels to uterus"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Implantation",
+          "content": "The blastocyst implants in the uterine wall, establishing pregnancy."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-reproduction-humans-lesson-5",
+    "topicId": "ls-gr12-reproduction-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Pregnancy and Development",
+    "order": 5,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain embryonic development",
+      "Describe fetal growth",
+      "Discuss maternal changes"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Stages",
+          "content": "Pregnancy lasts about 40 weeks, divided into trimesters."
+        },
+        {
+          "type": "list",
+          "title": "Development",
+          "content": [
+            "First trimester: organ formation",
+            "Second trimester: growth and movement",
+            "Third trimester: lung maturation",
+            "Placenta provides nutrients"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Maternal Adaptations",
+          "content": "Hormonal changes support fetal development and prepare for birth."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-reproduction-humans-lesson-6",
+    "topicId": "ls-gr12-reproduction-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Birth and Postnatal Care",
+    "order": 6,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe the birth process",
+      "Explain postnatal development",
+      "Discuss newborn care"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Labor and Delivery",
+          "content": "Birth involves uterine contractions and cervical dilation."
+        },
+        {
+          "type": "list",
+          "title": "Stages of Labor",
+          "content": [
+            "First stage: dilation and effacement",
+            "Second stage: pushing and delivery",
+            "Third stage: placenta expulsion",
+            "Fourth stage: recovery"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Postnatal Period",
+          "content": "Involves bonding, breastfeeding, and monitoring infant health."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-reproduction-humans-lesson-7",
+    "topicId": "ls-gr12-reproduction-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Reproductive Health",
+    "order": 7,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Identify common reproductive health issues",
+      "Explain contraception methods",
+      "Discuss sexually transmitted infections"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Importance",
+          "content": "Maintaining reproductive health is crucial for overall well-being."
+        },
+        {
+          "type": "list",
+          "title": "Contraception",
+          "content": [
+            "Barrier methods: condoms",
+            "Hormonal methods: pills",
+            "IUDs and implants",
+            "Sterilization"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "STIs",
+          "content": "Common infections include HIV, chlamydia, and gonorrhea, preventable through safe practices."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-principles-genetics-patterns-inheritance-lesson-1",
+    "topicId": "ls-gr12-principles-genetics-patterns-inheritance",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Mendelian Genetics",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain Mendel's laws",
+      "Define alleles and genes",
+      "Describe dominant and recessive traits"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Gregor Mendel",
+          "content": "Mendel's experiments with pea plants established the principles of inheritance."
+        },
+        {
+          "type": "list",
+          "title": "Mendel's Laws",
+          "content": [
+            "Law of Segregation: alleles separate",
+            "Law of Independent Assortment: genes assort independently",
+            "Law of Dominance: one allele masks the other"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Key Concepts",
+          "content": "Genes are units of inheritance, alleles are variants, and phenotypes result from genotypes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-principles-genetics-patterns-inheritance-lesson-2",
+    "topicId": "ls-gr12-principles-genetics-patterns-inheritance",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Monohybrid Crosses",
+    "order": 2,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Perform monohybrid crosses",
+      "Calculate genotypic and phenotypic ratios",
+      "Explain test crosses"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Monohybrid Cross",
+          "content": "A cross between individuals differing in one trait."
+        },
+        {
+          "type": "list",
+          "title": "Punnett Square",
+          "content": [
+            "Used to predict offspring genotypes",
+            "Shows all possible combinations",
+            "Ratio: 1:2:1 for heterozygous cross",
+            "3:1 phenotypic ratio"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Test Cross",
+          "content": "Crosses unknown genotype with recessive to determine genotype."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-principles-genetics-patterns-inheritance-lesson-3",
+    "topicId": "ls-gr12-principles-genetics-patterns-inheritance",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Dihybrid Crosses",
+    "order": 3,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain dihybrid inheritance",
+      "Use Punnett squares for two traits",
+      "Calculate ratios for dihybrid crosses"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Dihybrid Cross",
+          "content": "Involves two traits, following independent assortment."
+        },
+        {
+          "type": "list",
+          "title": "Ratios",
+          "content": [
+            "9:3:3:1 phenotypic ratio",
+            "1:2:1:2:4:2:1:2:1 genotypic ratio",
+            "Shows linkage if ratios differ",
+            "Assumes no linkage"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Applications",
+          "content": "Used to study inheritance of multiple traits simultaneously."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-principles-genetics-patterns-inheritance-lesson-4",
+    "topicId": "ls-gr12-principles-genetics-patterns-inheritance",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Sex-Linked Inheritance",
+    "order": 4,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain sex determination",
+      "Describe X-linked inheritance",
+      "Discuss sex-linked disorders"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Sex Chromosomes",
+          "content": "XX for females, XY for males determine sex."
+        },
+        {
+          "type": "list",
+          "title": "X-Linked Traits",
+          "content": [
+            "Genes on X chromosome",
+            "Males show recessive traits more",
+            "Examples: color blindness, hemophilia",
+            "Carrier females pass to sons"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Y-Linked Traits",
+          "content": "Rare, passed only from father to son."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-principles-genetics-patterns-inheritance-lesson-5",
+    "topicId": "ls-gr12-principles-genetics-patterns-inheritance",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Multiple Alleles",
+    "order": 5,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define multiple alleles",
+      "Explain ABO blood groups",
+      "Describe codominance and incomplete dominance"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Multiple Alleles",
+          "content": "A gene with more than two alleles in the population."
+        },
+        {
+          "type": "list",
+          "title": "ABO System",
+          "content": [
+            "A, B, O alleles",
+            "A and B codominant",
+            "O recessive",
+            "Four blood types"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Other Patterns",
+          "content": "Incomplete dominance shows blending, codominance shows both traits."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-principles-genetics-patterns-inheritance-lesson-6",
+    "topicId": "ls-gr12-principles-genetics-patterns-inheritance",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Polygenic Inheritance",
+    "order": 6,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain polygenic traits",
+      "Describe quantitative inheritance",
+      "Discuss environmental influences"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Polygenic Traits",
+          "content": "Traits controlled by multiple genes, showing continuous variation."
+        },
+        {
+          "type": "list",
+          "title": "Examples",
+          "content": [
+            "Height",
+            "Skin color",
+            "Intelligence",
+            "Bell-shaped distribution"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Factors",
+          "content": "Environment interacts with genes to influence phenotype."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-principles-genetics-patterns-inheritance-lesson-7",
+    "topicId": "ls-gr12-principles-genetics-patterns-inheritance",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Genetic Disorders",
+    "order": 7,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Identify common genetic disorders",
+      "Explain causes and inheritance",
+      "Discuss screening and treatment"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Types of Disorders",
+          "content": "Genetic disorders result from mutations or chromosomal abnormalities."
+        },
+        {
+          "type": "list",
+          "title": "Examples",
+          "content": [
+            "Cystic fibrosis: autosomal recessive",
+            "Sickle cell anemia: point mutation",
+            "Huntington's: autosomal dominant",
+            "Down syndrome: trisomy 21"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Management",
+          "content": "Includes genetic counseling, prenatal testing, and gene therapy."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-principles-genetics-patterns-inheritance-lesson-8",
+    "topicId": "ls-gr12-principles-genetics-patterns-inheritance",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Genetic Counseling",
+    "order": 8,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain genetic counseling",
+      "Describe pedigree analysis",
+      "Discuss ethical issues"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Purpose",
+          "content": "Genetic counseling helps individuals understand genetic risks."
+        },
+        {
+          "type": "list",
+          "title": "Tools",
+          "content": [
+            "Pedigree charts",
+            "Risk assessment",
+            "Prenatal diagnosis",
+            "Carrier testing"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ethics",
+          "content": "Involves informed consent, privacy, and decision-making."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-human-interaction-response-environmental-stimuli-lesson-1",
+    "topicId": "ls-gr12-human-interaction-response-environmental-stimuli",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Sensory Systems",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe the five senses",
+      "Explain sensory receptors",
+      "Discuss sensory processing"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Sensory Input",
+          "content": "Humans detect environmental stimuli through specialized sensory systems."
+        },
+        {
+          "type": "list",
+          "title": "Senses",
+          "content": [
+            "Vision: eyes detect light",
+            "Hearing: ears detect sound",
+            "Touch: skin receptors",
+            "Taste: tongue receptors",
+            "Smell: olfactory receptors"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Processing",
+          "content": "Sensory information is transmitted to the brain for interpretation."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-human-interaction-response-environmental-stimuli-lesson-2",
+    "topicId": "ls-gr12-human-interaction-response-environmental-stimuli",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Nervous System Coordination",
+    "order": 2,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain nervous system structure",
+      "Describe neural pathways",
+      "Discuss reflexes"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Central and Peripheral",
+          "content": "The nervous system coordinates responses to stimuli."
+        },
+        {
+          "type": "list",
+          "title": "Components",
+          "content": [
+            "Brain and spinal cord: CNS",
+            "Nerves: PNS",
+            "Neurons: transmit signals",
+            "Synapses: junctions"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Reflexes",
+          "content": "Automatic responses bypass conscious thought for quick reactions."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-human-interaction-response-environmental-stimuli-lesson-3",
+    "topicId": "ls-gr12-human-interaction-response-environmental-stimuli",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Homeostatic Mechanisms",
+    "order": 3,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define homeostasis",
+      "Explain feedback mechanisms",
+      "Describe thermoregulation"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Homeostasis",
+          "content": "Maintenance of stable internal conditions despite external changes."
+        },
+        {
+          "type": "list",
+          "title": "Feedback Loops",
+          "content": [
+            "Negative feedback: opposes change",
+            "Positive feedback: amplifies change",
+            "Examples: temperature regulation",
+            "Blood glucose control"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Importance",
+          "content": "Essential for survival and optimal functioning."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-human-interaction-response-environmental-stimuli-lesson-4",
+    "topicId": "ls-gr12-human-interaction-response-environmental-stimuli",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Response to Stress",
+    "order": 4,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain the stress response",
+      "Describe fight-or-flight",
+      "Discuss chronic stress effects"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Stress Response",
+          "content": "The body activates physiological changes to cope with threats."
+        },
+        {
+          "type": "list",
+          "title": "Fight-or-Flight",
+          "content": [
+            "Adrenaline release",
+            "Increased heart rate",
+            "Heightened senses",
+            "Energy mobilization"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Long-term Effects",
+          "content": "Chronic stress can lead to health issues like hypertension."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-human-interaction-response-environmental-stimuli-lesson-5",
+    "topicId": "ls-gr12-human-interaction-response-environmental-stimuli",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Behavioral Adaptations",
+    "order": 5,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define behavioral adaptations",
+      "Explain learned vs. innate behaviors",
+      "Discuss social behaviors"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Adaptations",
+          "content": "Behaviors that help organisms survive and reproduce."
+        },
+        {
+          "type": "list",
+          "title": "Types",
+          "content": [
+            "Innate: instinctual",
+            "Learned: acquired through experience",
+            "Social: interactions with others",
+            "Migration and hibernation"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Human Behaviors",
+          "content": "Include communication, cooperation, and cultural practices."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-human-interaction-response-environmental-stimuli-lesson-6",
+    "topicId": "ls-gr12-human-interaction-response-environmental-stimuli",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 2,
+    "title": "Environmental Impact on Health",
+    "order": 6,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain environmental health",
+      "Describe pollution effects",
+      "Discuss preventive measures"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Environmental Factors",
+          "content": "External conditions affect human health and physiology."
+        },
+        {
+          "type": "list",
+          "title": "Impacts",
+          "content": [
+            "Air pollution: respiratory issues",
+            "Water contamination: diseases",
+            "Climate change: heat stress",
+            "Noise pollution: stress"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Mitigation",
+          "content": "Involves lifestyle changes and policy interventions."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-endocrine-regulation-homeostasis-humans-lesson-1",
+    "topicId": "ls-gr12-endocrine-regulation-homeostasis-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Introduction to Endocrine System",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe endocrine glands",
+      "Explain hormone functions",
+      "Compare endocrine and nervous systems"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Endocrine System",
+          "content": "A network of glands that secrete hormones to regulate body functions."
+        },
+        {
+          "type": "list",
+          "title": "Major Glands",
+          "content": [
+            "Pituitary: master gland",
+            "Thyroid: metabolism",
+            "Adrenals: stress response",
+            "Pancreas: blood sugar",
+            "Gonads: reproduction"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hormones",
+          "content": "Chemical messengers that travel via bloodstream to target cells."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-endocrine-regulation-homeostasis-humans-lesson-2",
+    "topicId": "ls-gr12-endocrine-regulation-homeostasis-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Hormones and Their Functions",
+    "order": 2,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Classify hormones",
+      "Explain hormone action",
+      "Describe feedback mechanisms"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Hormone Types",
+          "content": "Steroid and peptide hormones differ in structure and action."
+        },
+        {
+          "type": "list",
+          "title": "Functions",
+          "content": [
+            "Growth hormone: promotes growth",
+            "Insulin: regulates glucose",
+            "Adrenaline: fight-or-flight",
+            "Estrogen: female development"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Mechanism",
+          "content": "Hormones bind to receptors, triggering cellular responses."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-endocrine-regulation-homeostasis-humans-lesson-3",
+    "topicId": "ls-gr12-endocrine-regulation-homeostasis-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Pituitary Gland",
+    "order": 3,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe pituitary structure",
+      "Explain anterior pituitary hormones",
+      "Discuss posterior pituitary functions"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Master Gland",
+          "content": "The pituitary controls other endocrine glands."
+        },
+        {
+          "type": "list",
+          "title": "Hormones",
+          "content": [
+            "GH: growth",
+            "TSH: thyroid stimulation",
+            "ACTH: adrenal stimulation",
+            "LH/FSH: reproduction",
+            "ADH: water retention",
+            "Oxytocin: labor and bonding"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Regulation",
+          "content": "Controlled by hypothalamus via releasing hormones."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-endocrine-regulation-homeostasis-humans-lesson-4",
+    "topicId": "ls-gr12-endocrine-regulation-homeostasis-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Thyroid and Parathyroid",
+    "order": 4,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain thyroid function",
+      "Describe parathyroid role",
+      "Discuss disorders"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Thyroid Hormones",
+          "content": "Regulate metabolism, growth, and development."
+        },
+        {
+          "type": "list",
+          "title": "Functions",
+          "content": [
+            "T3 and T4: increase metabolic rate",
+            "Calcitonin: lowers blood calcium",
+            "Parathyroid hormone: raises calcium",
+            "Iodine required for synthesis"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disorders",
+          "content": "Hypothyroidism, hyperthyroidism, and goiter."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-endocrine-regulation-homeostasis-humans-lesson-5",
+    "topicId": "ls-gr12-endocrine-regulation-homeostasis-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Adrenal Glands",
+    "order": 5,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe adrenal structure",
+      "Explain cortisol function",
+      "Discuss adrenal disorders"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Adrenal Hormones",
+          "content": "Produce steroids and catecholamines for stress response."
+        },
+        {
+          "type": "list",
+          "title": "Key Hormones",
+          "content": [
+            "Cortisol: stress hormone",
+            "Aldosterone: sodium retention",
+            "Adrenaline: emergency response",
+            "Androgens: male characteristics"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Addison's Disease",
+          "content": "Results from adrenal insufficiency, causing fatigue and low blood pressure."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-endocrine-regulation-homeostasis-humans-lesson-6",
+    "topicId": "ls-gr12-endocrine-regulation-homeostasis-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Pancreas and Blood Sugar",
+    "order": 6,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain pancreatic function",
+      "Describe insulin and glucagon",
+      "Discuss diabetes"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Pancreatic Hormones",
+          "content": "Regulate blood glucose levels."
+        },
+        {
+          "type": "list",
+          "title": "Insulin and Glucagon",
+          "content": [
+            "Insulin: lowers blood sugar",
+            "Glucagon: raises blood sugar",
+            "Beta cells produce insulin",
+            "Alpha cells produce glucagon"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Diabetes",
+          "content": "Type 1: autoimmune destruction of beta cells; Type 2: insulin resistance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-endocrine-regulation-homeostasis-humans-lesson-7",
+    "topicId": "ls-gr12-endocrine-regulation-homeostasis-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Reproductive Hormones",
+    "order": 7,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe gonadotropins",
+      "Explain sex hormones",
+      "Discuss puberty and menopause"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Gonadotropins",
+          "content": "LH and FSH stimulate gonadal function."
+        },
+        {
+          "type": "list",
+          "title": "Sex Hormones",
+          "content": [
+            "Testosterone: male development",
+            "Estrogen and progesterone: female cycle",
+            "Puberty: hormonal changes",
+            "Menopause: cessation of cycles"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Feedback Loops",
+          "content": "Hormones regulate each other to maintain balance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-environmental-responses-plants-lesson-1",
+    "topicId": "ls-gr12-environmental-responses-plants",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Plant Tropisms",
+    "order": 1,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define tropisms",
+      "Explain phototropism",
+      "Describe gravitropism"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Tropisms",
+          "content": "Directed growth responses to environmental stimuli."
+        },
+        {
+          "type": "list",
+          "title": "Types",
+          "content": [
+            "Phototropism: growth towards light",
+            "Gravitropism: growth with gravity",
+            "Thigmotropism: response to touch",
+            "Hydrotropism: response to water"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Mechanisms",
+          "content": "Involve differential growth due to hormone distribution."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-environmental-responses-plants-lesson-2",
+    "topicId": "ls-gr12-environmental-responses-plants",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Phototropism and Auxins",
+    "order": 2,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain auxin role in phototropism",
+      "Describe experiments",
+      "Discuss auxin applications"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Auxins",
+          "content": "Plant hormones that promote cell elongation."
+        },
+        {
+          "type": "list",
+          "title": "Phototropism Mechanism",
+          "content": [
+            "Light causes auxin redistribution",
+            "Higher auxin on shaded side",
+            "Faster growth on shaded side",
+            "Darwin's experiments"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Uses",
+          "content": "Auxins used in agriculture for rooting and fruit setting."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-environmental-responses-plants-lesson-3",
+    "topicId": "ls-gr12-environmental-responses-plants",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Gravitropism",
+    "order": 3,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain root and shoot gravitropism",
+      "Describe statoliths",
+      "Discuss amyloplasts"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Gravitropism",
+          "content": "Growth in response to gravity."
+        },
+        {
+          "type": "list",
+          "title": "Mechanisms",
+          "content": [
+            "Roots: positive gravitropism",
+            "Shoots: negative gravitropism",
+            "Statoliths: starch-filled organelles",
+            "Auxin redistribution"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Importance",
+          "content": "Ensures proper orientation for nutrient uptake and light capture."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-environmental-responses-plants-lesson-4",
+    "topicId": "ls-gr12-environmental-responses-plants",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Thigmotropism",
+    "order": 4,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define thigmotropism",
+      "Explain tendrils and roots",
+      "Discuss ethylene role"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Touch Response",
+          "content": "Growth response to mechanical stimuli."
+        },
+        {
+          "type": "list",
+          "title": "Examples",
+          "content": [
+            "Tendrils coil around supports",
+            "Roots grow along surfaces",
+            "Venus flytrap closure",
+            "Ethylene production"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Mechanism",
+          "content": "Involves calcium ions and hormone signaling."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-environmental-responses-plants-lesson-5",
+    "topicId": "ls-gr12-environmental-responses-plants",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 3,
+    "title": "Plant Responses to Stress",
+    "order": 5,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain abiotic stress",
+      "Describe drought responses",
+      "Discuss pathogen defense"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Stress Responses",
+          "content": "Plants adapt to environmental challenges."
+        },
+        {
+          "type": "list",
+          "title": "Types",
+          "content": [
+            "Drought: ABA accumulation",
+            "Salt stress: ion exclusion",
+            "Cold: antifreeze proteins",
+            "Pathogens: hypersensitive response"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hormones",
+          "content": "ABA, jasmonic acid, and salicylic acid mediate stress responses."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-natural-selection-evolutionary-change-lesson-1",
+    "topicId": "ls-gr12-natural-selection-evolutionary-change",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Darwin's Theory",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain natural selection",
+      "Describe Darwin's observations",
+      "Discuss evolution by natural selection"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Charles Darwin",
+          "content": "Proposed that species change over time through natural selection."
+        },
+        {
+          "type": "list",
+          "title": "Key Ideas",
+          "content": [
+            "Variation exists in populations",
+            "Overproduction of offspring",
+            "Struggle for existence",
+            "Survival of the fittest"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Evidence",
+          "content": "Fossil record, biogeography, and homologous structures support the theory."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-natural-selection-evolutionary-change-lesson-2",
+    "topicId": "ls-gr12-natural-selection-evolutionary-change",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Evidence for Evolution",
+    "order": 2,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe fossil evidence",
+      "Explain comparative anatomy",
+      "Discuss molecular evidence"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Fossils",
+          "content": "Show transitional forms and extinct species."
+        },
+        {
+          "type": "list",
+          "title": "Types of Evidence",
+          "content": [
+            "Homologous structures: similar ancestry",
+            "Analogous structures: similar function",
+            "Vestigial organs: reduced structures",
+            "DNA sequencing: genetic similarity"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Biogeography",
+          "content": "Distribution of species reflects evolutionary history."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-natural-selection-evolutionary-change-lesson-3",
+    "topicId": "ls-gr12-natural-selection-evolutionary-change",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Mechanisms of Evolution",
+    "order": 3,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain genetic variation",
+      "Describe mutation and recombination",
+      "Discuss genetic drift"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Sources of Variation",
+          "content": "Mutations, sexual reproduction, and gene flow provide diversity."
+        },
+        {
+          "type": "list",
+          "title": "Mechanisms",
+          "content": [
+            "Natural selection: differential survival",
+            "Genetic drift: random changes",
+            "Gene flow: migration",
+            "Sexual selection: mate choice"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hardy-Weinberg",
+          "content": "Equilibrium model for non-evolving populations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-natural-selection-evolutionary-change-lesson-4",
+    "topicId": "ls-gr12-natural-selection-evolutionary-change",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Natural Selection",
+    "order": 4,
+    "duration":  "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain types of selection",
+      "Describe stabilizing selection",
+      "Discuss disruptive selection"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Selection Types",
+          "content": "Different forms favor different traits."
+        },
+        {
+          "type": "list",
+          "title": "Forms",
+          "content": [
+            "Stabilizing: favors average",
+            "Directional: favors extreme",
+            "Disruptive: favors extremes",
+            "Sexual: favors attractive traits"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Examples",
+          "content": "Peppered moths and antibiotic resistance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-natural-selection-evolutionary-change-lesson-5",
+    "topicId": "ls-gr12-natural-selection-evolutionary-change",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Speciation",
+    "order": 5,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define speciation",
+      "Explain allopatric speciation",
+      "Describe sympatric speciation"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Speciation",
+          "content": "Formation of new species from existing ones."
+        },
+        {
+          "type": "list",
+          "title": "Modes",
+          "content": [
+            "Allopatric: geographic isolation",
+            "Sympatric: within same area",
+            "Parapatric: adjacent populations",
+            "Reproductive barriers"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Barriers",
+          "content": "Prezygotic and postzygotic mechanisms prevent interbreeding."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-natural-selection-evolutionary-change-lesson-6",
+    "topicId": "ls-gr12-natural-selection-evolutionary-change",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Adaptive Radiation",
+    "order": 6,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain adaptive radiation",
+      "Describe Darwin's finches",
+      "Discuss island biogeography"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Adaptive Radiation",
+          "content": "Rapid diversification into multiple species."
+        },
+        {
+          "type": "list",
+          "title": "Examples",
+          "content": [
+            "Galapagos finches",
+            "Hawaiian honeycreepers",
+            "Australian marsupials",
+            "Diverse adaptations"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Causes",
+          "content": "Colonization of new environments with available niches."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-natural-selection-evolutionary-change-lesson-7",
+    "topicId": "ls-gr12-natural-selection-evolutionary-change",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Human Evolution",
+    "order": 7,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe hominid evolution",
+      "Explain bipedalism",
+      "Discuss brain expansion"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Human Ancestry",
+          "content": "Humans evolved from ape-like ancestors."
+        },
+        {
+          "type": "list",
+          "title": "Key Changes",
+          "content": [
+            "Bipedalism: walking on two legs",
+            "Increased brain size",
+            "Tool use",
+            "Reduced canines"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Fossils",
+          "content": "Lucy, Turkana Boy, and Neanderthals provide evidence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-natural-selection-evolutionary-change-lesson-8",
+    "topicId": "ls-gr12-natural-selection-evolutionary-change",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Modern Evolutionary Theory",
+    "order": 8,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain modern synthesis",
+      "Describe neutral theory",
+      "Discuss molecular evolution"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Modern Synthesis",
+          "content": "Integration of Darwinism with genetics."
+        },
+        {
+          "type": "list",
+          "title": "Advances",
+          "content": [
+            "Population genetics",
+            "Neutral mutations",
+            "Molecular clocks",
+            "Evolutionary developmental biology"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Current Research",
+          "content": "Genomics and bioinformatics enhance understanding."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-evolutionary-history-humans-lesson-1",
+    "topicId": "ls-gr12-evolutionary-history-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Primate Evolution",
+    "order": 1,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe primate characteristics",
+      "Explain primate phylogeny",
+      "Discuss human-primate similarities"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Primates",
+          "content": "Order including humans, apes, monkeys, and prosimians."
+        },
+        {
+          "type": "list",
+          "title": "Features",
+          "content": [
+            "Opposable thumbs",
+            "Forward-facing eyes",
+            "Large brains",
+            "Social behaviors"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Evolution",
+          "content": "Primates diverged from other mammals about 65 million years ago."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-evolutionary-history-humans-lesson-2",
+    "topicId": "ls-gr12-evolutionary-history-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Early Hominids",
+    "order": 2,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Define hominids",
+      "Describe Australopithecus",
+      "Explain bipedal origins"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Hominids",
+          "content": "Family including humans and extinct relatives."
+        },
+        {
+          "type": "list",
+          "title": "Early Species",
+          "content": [
+            "Australopithecus afarensis: Lucy",
+            "Bipedal walking",
+            "Small brain",
+            "East African fossils"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Adaptations",
+          "content": "Bipedalism freed hands for tool use and carrying."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-evolutionary-history-humans-lesson-3",
+    "topicId": "ls-gr12-evolutionary-history-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Australopithecus",
+    "order": 3,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Describe Australopithecus species",
+      "Explain their lifestyle",
+      "Discuss transition to Homo"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Australopithecus",
+          "content": "Genus of early hominids from 4-2 million years ago."
+        },
+        {
+          "type": "list",
+          "title": "Species",
+          "content": [
+            "A. afarensis: gracile",
+            "A. africanus: robust",
+            "Bipedal locomotion",
+            "Mixed diet"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Significance",
+          "content": "Bridge between apes and later hominids."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-evolutionary-history-humans-lesson-4",
+    "topicId": "ls-gr12-evolutionary-history-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Homo Genus",
+    "order": 4,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain Homo habilis",
+      "Describe Homo erectus",
+      "Discuss Homo sapiens emergence"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Homo Genus",
+          "content": "Includes modern humans and ancestors."
+        },
+        {
+          "type": "list",
+          "title": "Key Species",
+          "content": [
+            "H. habilis: tool maker",
+            "H. erectus: first to leave Africa",
+            "H. neanderthalensis: extinct relative",
+            "H. sapiens: modern humans"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Advancements",
+          "content": "Increased brain size, tool use, and migration."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-evolutionary-history-humans-lesson-5",
+    "topicId": "ls-gr12-evolutionary-history-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Modern Humans",
+    "order": 5,
+    "duration": "30 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain out-of-Africa hypothesis",
+      "Describe human migrations",
+      "Discuss genetic diversity"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Origin",
+          "content": "Modern humans evolved in Africa about 200,000 years ago."
+        },
+        {
+          "type": "list",
+          "title": "Migrations",
+          "content": [
+            "Out of Africa around 60,000 years ago",
+            "Settled Asia, Europe, Americas",
+            "Interbred with Neanderthals",
+            "Cultural developments"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Diversity",
+          "content": "Genetic variation reflects migration patterns."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-gr12-evolutionary-history-humans-lesson-6",
+    "topicId": "ls-gr12-evolutionary-history-humans",
+    "subject": "life-sciences",
+    "grade": 12,
+    "term": 4,
+    "title": "Cultural Evolution",
+    "order": 6,
+    "duration": "25 min",
+    "difficulty": "advanced",
+    "objectives": [
+      "Explain cultural evolution",
+      "Describe technological advances",
+      "Discuss social developments"
+    ],
+    "content": {
+      "sections": [
+        {
+          "type": "text",
+          "title": "Culture",
+          "content": "Learned behaviors passed through generations."
+        },
+        {
+          "type": "list",
+          "title": "Milestones",
+          "content": [
+            "Fire use",
+            "Agriculture",
+            "Writing systems",
+            "Industrial revolution"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Impact",
+          "content": "Culture has shaped human evolution and adaptation."
+        }
+      ]
+    }
+  }
+]

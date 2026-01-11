@@ -1,0 +1,70 @@
+[
+  {
+    "id": "progress-alex-dna",
+    "userId": "user-1",
+    "topicId": "dna-genetic-information",
+    "completedLessons": ["ls-gr12-dna-genetic-information-lesson-1"],
+    "inProgressLesson": "ls-gr12-dna-genetic-information-lesson-2",
+    "completedQuizzes": ["dna-genetic-information-quiz"],
+    "quizScores": {
+      "dna-genetic-information-quiz": 90
+    },
+    "totalTimeSpent": 180,
+    "lastAccessed": "2024-01-08",
+    "progressPercentage": 20
+  },
+  {
+    "id": "progress-sarah-meiosis",
+    "userId": "user-2",
+    "topicId": "cell-division-meiosis",
+    "completedLessons": ["ls-gr12-cell-division-meiosis-lesson-1"],
+    "inProgressLesson": null,
+    "completedQuizzes": ["cell-division-meiosis-quiz"],
+    "quizScores": {
+      "cell-division-meiosis-quiz": 95
+    },
+    "totalTimeSpent": 240,
+    "lastAccessed": "2024-01-07",
+    "progressPercentage": 25
+  },
+  {
+    "id": "progress-mike-reproduction",
+    "userId": "user-3",
+    "topicId": "reproduction-vertebrates",
+    "completedLessons": ["ls-gr12-reproduction-vertebrates-lesson-1"],
+    "inProgressLesson": null,
+    "completedQuizzes": ["reproduction-vertebrates-quiz"],
+    "quizScores": {
+      "reproduction-vertebrates-quiz": 88
+    },
+    "totalTimeSpent": 300,
+    "lastAccessed": "2024-01-08",
+    "progressPercentage": 15
+  },
+  {
+    "id": "progress-alex-human-reproduction",
+    "userId": "user-1",
+    "topicId": "human-reproduction",
+    "completedLessons": [],
+    "inProgressLesson": "ls-gr12-human-reproduction-lesson-1",
+    "completedQuizzes": [],
+    "quizScores": {},
+    "totalTimeSpent": 45,
+    "lastAccessed": "2024-01-06",
+    "progressPercentage": 5
+  },
+  {
+    "id": "progress-sarah-genetics",
+    "userId": "user-2",
+    "topicId": "genetics-inheritance",
+    "completedLessons": ["ls-gr12-genetics-inheritance-lesson-1"],
+    "inProgressLesson": null,
+    "completedQuizzes": ["genetics-inheritance-quiz"],
+    "quizScores": {
+      "genetics-inheritance-quiz": 94
+    },
+    "totalTimeSpent": 120,
+    "lastAccessed": "2024-01-05",
+    "progressPercentage": 10
+  }
+]
