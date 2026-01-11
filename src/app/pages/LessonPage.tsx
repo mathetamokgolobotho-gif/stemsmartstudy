@@ -17,11 +17,11 @@ const toArray = (content: string | string[]) => Array.isArray(content) ? content
 
 // Reusable bullet list component
 const BulletList: React.FC<{ items: string[] }> = ({ items }) => (
-  <div className="space-y-3">
+  <div className="space-y-3 sm:space-y-3">
     {items.map((item, i) => (
       <div key={i} className="flex gap-3">
-        <span className="flex-shrink-0 mt-1.5 h-1.5 w-1.5 rounded-full bg-teal-500" />
-        <span>{item}</span>
+        <span className="flex-shrink-0 mt-1 sm:mt-1.5 h-1.5 w-1.5 rounded-full bg-teal-500" />
+        <span className="text-sm sm:text-base">{item}</span>
       </div>
     ))}
   </div>
@@ -50,12 +50,12 @@ export default function LessonPage() {
 
   if (!lesson) {
     return (
-      <div className="min-h-screen bg-[#0a0a0f] flex items-center justify-center">
+      <div className="min-h-screen bg-[#0a0a0f] flex items-center justify-center px-4">
         <div className="text-white text-center">
-          <h1 className="text-2xl mb-4">Lesson Not Found</h1>
+          <h1 className="text-xl sm:text-2xl mb-4">Lesson Not Found</h1>
           <Link
             to="/dashboard"
-            className="text-teal-500 hover:text-teal-400 transition-colors"
+            className="text-teal-500 hover:text-teal-400 transition-colors min-h-[44px] py-3 px-4 inline-block"
           >
             Return to Dashboard
           </Link>
@@ -69,10 +69,10 @@ export default function LessonPage() {
   return (
     <div className="min-h-screen bg-[#0a0a0f]">
       <header className="border-b border-gray-800">
-        <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 py-4 flex items-center justify-between">
+        <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between">
           <Link
             to={`/topics/${lesson.topicId}`}
-            className="flex items-center gap-2 text-gray-400 hover:text-teal-500 transition-colors"
+            className="flex items-center gap-2 text-gray-400 hover:text-teal-500 transition-colors min-h-[44px] py-2"
           >
             <ArrowLeft className="h-5 w-5" />
             <span>Back to Lessons</span>
@@ -83,10 +83,10 @@ export default function LessonPage() {
         </div>
       </header>
 
-      <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 py-8 sm:py-12">
+      <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 py-6 sm:py-8 md:py-12">
         {/* Lesson Header */}
-        <div className="mb-8 sm:mb-12">
-          <div className="mb-4 flex items-center gap-3 text-sm text-gray-400">
+        <div className="mb-6 sm:mb-8 md:mb-12">
+          <div className="mb-4 sm:mb-4 flex items-center gap-3 text-sm text-gray-400">
             <span>Lesson {lesson.order}</span>
             <span>•</span>
             <div className="flex items-center gap-2">
@@ -94,7 +94,7 @@ export default function LessonPage() {
               <span>{lesson.duration}</span>
             </div>
           </div>
-          <h1 className="mb-4 sm:mb-6 text-3xl sm:text-4xl text-white">{lesson.title}</h1>
+          <h1 className="mb-4 sm:mb-6 text-2xl sm:text-3xl md:text-4xl text-white leading-tight">{lesson.title}</h1>
         </div>
 
         {/* Lesson Content */}
@@ -115,13 +115,13 @@ export default function LessonPage() {
         ) : lessonId === "ls-gr12-dna-genetic-information-lesson-8" ? (
           <TopicMasteryAssessment />
         ) : (
-          <div className="mb-8 sm:mb-12 space-y-6 sm:space-y-8 text-gray-300 leading-relaxed">
+          <div className="mb-6 sm:mb-8 md:mb-12 space-y-4 sm:space-y-6 md:space-y-8 text-gray-300 leading-relaxed">
             {sections.map((section, index) => (
               <section key={index}>
-                <h2 className="mb-3 sm:mb-4 text-xl sm:text-2xl text-white">{section.title}</h2>
+                <h2 className="mb-3 sm:mb-4 text-lg sm:text-xl md:text-2xl text-white">{section.title}</h2>
 
                 {section.type === "text-with-formula" && (
-                  <p className="mb-3 sm:mb-4">
+                  <p className="mb-4 sm:mb-4">
                     {renderTextWithInlineMath(String(section.content))}
                   </p>
                 )}
@@ -159,13 +159,13 @@ export default function LessonPage() {
 
       {/* Practice CTA for Lesson 1 */}
       {lessonId === "ls-gr12-dna-genetic-information-lesson-1" && (
-        <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-8 sm:pb-12">
-          <div className="mt-8 bg-gradient-to-r from-teal-900/30 to-purple-900/30 rounded-xl p-8 border border-teal-600/50 text-center">
-            <h3 className="text-xl font-semibold text-teal-300 mb-4">Ready to practise?</h3>
-            <p className="text-gray-300 mb-6">Test your understanding with practice questions.</p>
+        <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-6 sm:pb-8 md:pb-12">
+          <div className="mt-6 sm:mt-8 bg-gradient-to-r from-teal-900/30 to-purple-900/30 rounded-xl p-6 sm:p-8 border border-teal-600/50 text-center">
+            <h3 className="text-lg sm:text-xl font-semibold text-teal-300 mb-3 sm:mb-4">Ready to practise?</h3>
+            <p className="text-gray-300 mb-5 sm:mb-6 text-sm sm:text-base">Test your understanding with practice questions.</p>
             <Link
               to="/quiz/dna-caps-grade12"
-              className="inline-block bg-teal-600 hover:bg-teal-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors"
+              className="inline-block bg-teal-600 hover:bg-teal-700 text-white font-semibold py-3 px-6 sm:py-3 sm:px-6 rounded-lg transition-colors min-h-[44px] text-sm sm:text-base"
             >
               Start Practice
             </Link>
